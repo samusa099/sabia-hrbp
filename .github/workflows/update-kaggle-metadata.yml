@@ -9,11 +9,12 @@ on:
       - "10_Kaggle/generate_kaggle_metadata.py"
       - ".github/workflows/update-kaggle-metadata.yml"
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   generate-metadata:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
